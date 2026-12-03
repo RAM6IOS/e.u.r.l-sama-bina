@@ -1,0 +1,6 @@
+{
+  "name": "E.U.R.L SAMA BINA — Bureau d'Études & Entreprise de Réalisation",
+  "description": "E.U.R.L SAMA BINA : bureau d'études architecturales, génie civil et entreprise de réalisation en travaux de bâtiment, travaux publics et hydrauliques à Ben Aknoun, Alger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

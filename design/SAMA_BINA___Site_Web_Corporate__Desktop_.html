@@ -1,0 +1,1305 @@
+<!DOCTYPE html><html lang="fr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E.U.R.L SAMA BINA — Bureau d&#39;Études &amp; Entreprise de Réalisation</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9105682b726f4108===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'architectural-gold': '#E9B94F',
+        'deep-purple': '#281B3C',
+        'warm-gray': '#F5F3F0',
+        'stone-gray': '#D8D2C8',
+        'charcoal': '#29262D',
+        'light-primary': '#281B3C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#372A4C',
+        'light-on-primary-container': '#ECDCFF',
+        'light-secondary': '#E9B94F',
+        'light-on-secondary': '#261A00',
+        'light-secondary-container': '#FFDEA0',
+        'light-on-secondary-container': '#402D00',
+        'light-tertiary': '#665F33',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#1E6B43',
+        'light-on-success': '#FFFFFF',
+        'light-background': '#F5F3F0',
+        'light-on-background': '#29262D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EAE7E1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E4E2DF',
+        'light-on-surface': '#29262D',
+        'light-on-surface-variant': '#57535C',
+        'light-outline': '#7A757E',
+        'light-outline-variant': '#D8D2C8',
+        'light-inverse-surface': '#281B3C',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-scrim': '#000000',
+        'dark-primary': '#D1BFEA',
+        'dark-on-primary': '#281B3C',
+        'dark-primary-container': '#372A4C',
+        'dark-on-primary-container': '#ECDCFF',
+        'dark-secondary': '#E9B94F',
+        'dark-on-secondary': '#261A00',
+        'dark-secondary-container': '#5C4300',
+        'dark-on-secondary-container': '#FFDEA0',
+        'dark-tertiary': '#D1C792',
+        'dark-on-tertiary': '#363109',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#6DD59B',
+        'dark-on-success': '#00391F',
+        'dark-background': '#16131B',
+        'dark-on-background': '#F5F3F0',
+        'dark-surface': '#1D1924',
+        'dark-surface-dim': '#16131B',
+        'dark-surface-bright': '#2E2838',
+        'dark-surface-container-lowest': '#110E15',
+        'dark-surface-container-low': '#221D2A',
+        'dark-surface-container': '#281B3C',
+        'dark-surface-container-high': '#372A4C',
+        'dark-on-surface': '#F5F3F0',
+        'dark-on-surface-variant': '#CBC4CE',
+        'dark-outline': '#948F98',
+        'dark-outline-variant': '#49454D',
+        'dark-inverse-surface': '#F5F3F0',
+        'dark-inverse-on-surface': '#29262D',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Red Hat Display"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Fira Code"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&amp;family=Radio+Canada+Big:wght@400;500;600&amp;family=Red+Hat+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased min-h-screen flex flex-col">
+
+  <!-- 03. STICKY HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+      <a href="#accueil" class="flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+        <div class="h-14 w-14 bg-light-surface border border-light-outline-variant rounded-sm p-1 flex items-center justify-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYBYLDWCqwP4iEnvmji5LCJxq_ZQowqWMwGEnc7DvZK-ncOgSR6ug5damUZYaBlXuCo2AtWONiIN3KstI58AXhd4U7JO5ip8VWcN9OvwUl1JX4kGcz669EtwTWSR9u9damaXvd7zSxXpBNQD3-pKEFejoVaGYcmMycGrSroPkZTd51E7Dm1bgod7u2C2Kd1x8jMaxXMkPighC4iGRk2h3nFtiJItAHJ-Xf4BtlSFrB6c_kavFcQXGjDik" alt="Logo officiel E.U.R.L SAMA BINA" class="h-full w-full object-contain" data-stitch-original-src="9d949d3113d01ed5===../../uploads/915079465_1822642516533128_7307825561464-d5fe4d.jpg">
+        </div>
+        <div class="hidden xl:flex flex-col">
+          <span class="font-headline text-title-md text-light-primary leading-tight">E.U.R.L SAMA BINA</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Étude &amp; Réalisation</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-7">
+        <a href="#accueil" class="font-headline text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Accueil</a>
+        <a href="#apropos" class="font-headline text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">À propos</a>
+        <a href="#expertises" class="font-headline text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Nos expertises</a>
+        <a href="#realisations" class="font-headline text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Nos réalisations</a>
+        <a href="#equipements" class="font-headline text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Nos équipements</a>
+        <a href="#contact" class="font-headline text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <!-- COMPONENT: button-primary -->
+        <a href="#devis" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 bg-light-secondary text-light-on-secondary px-6 py-3 rounded-sm font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg">Demander un devis</span>
+        </a>
+        <button id="mobile-menu-open" type="button" aria-label="Ouvrir le menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-primary rounded-sm">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-light-scrim/60"></div>
+    <div class="fixed right-0 top-0 bottom-0 w-80 max-w-full bg-light-surface border-l border-light-outline-variant p-6 flex flex-col justify-between">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+          <span class="font-headline text-title-md text-light-primary">E.U.R.L SAMA BINA</span>
+          <button id="mobile-menu-close" type="button" aria-label="Fermer le menu" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-primary rounded-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-4">
+          <a href="#accueil" class="drawer-link font-headline text-title-lg text-light-on-surface hover:text-light-primary py-1">Accueil</a>
+          <a href="#apropos" class="drawer-link font-headline text-title-lg text-light-on-surface hover:text-light-primary py-1">À propos</a>
+          <a href="#expertises" class="drawer-link font-headline text-title-lg text-light-on-surface hover:text-light-primary py-1">Nos expertises</a>
+          <a href="#realisations" class="drawer-link font-headline text-title-lg text-light-on-surface hover:text-light-primary py-1">Nos réalisations</a>
+          <a href="#equipements" class="drawer-link font-headline text-title-lg text-light-on-surface hover:text-light-primary py-1">Nos équipements</a>
+          <a href="#contact" class="drawer-link font-headline text-title-lg text-light-on-surface hover:text-light-primary py-1">Contact</a>
+        </nav>
+      </div>
+      <div class="flex flex-col gap-3 pt-6 border-t border-light-outline-variant">
+        <a href="#devis" class="drawer-link inline-flex items-center justify-center gap-2 bg-light-secondary text-light-on-secondary px-5 py-3 rounded-sm font-headline text-label-lg">
+          <span data-design-text-token="label-lg">Demander un devis</span>
+        </a>
+        <a href="https://wa.me/213771050465" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-5 py-3 rounded-sm font-headline text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">WhatsApp Direct</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main class="flex-1">
+
+    <!-- 04. HOMEPAGE HERO -->
+    <section id="accueil" class="relative bg-light-primary text-light-on-primary overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOBDHldS4RGf8hkMejVqXfuXtzFm98Ly6frLaoauu9x4OVF_okKlVkqvePHERohMrm2Wnr_BE_tQ_9-9QNaMhb2W8B-JZpQuHxIq3tTvzXrSsP7clFOHiZ_HT3obNv-PwSX_a_2L-9j5Ns87-gTa81ri5s4-11XnfWk8N8TevMG32rNJ_5PmG8gdwgNtpI6Ba5ZaVPnv_ydOL0SttUhS-UUV64V2RK2WXy4-PwPVde_E7hHEt6h4MInMwCsA" alt="Architecture contemporaine et réalisation immobilière" class="w-full h-full object-cover" data-stitch-original-src="ccc1430369e2888f===../../images/hero_architecture.jpg">
+        <div class="absolute inset-0 bg-light-primary/75"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-8 py-24 lg:py-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+        <div class="lg:col-span-8 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-3">
+            <span class="w-8 h-0.5 bg-light-secondary"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase">E.U.R.L SAMA BINA — ÉTUDE &amp; RÉALISATION</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-primary text-balance">
+            Construire aujourd&#39;hui les projets de demain.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary/90 max-w-prose text-pretty">
+            De l&#39;étude architecturale à la réalisation, SAMA BINA vous accompagne dans vos projets de construction, de rénovation et d&#39;aménagement avec une approche intégrée et pluridisciplinaire.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="#expertises" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-light-secondary text-light-on-secondary px-6 py-3 rounded-sm font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container">
+              <span data-design-text-token="label-lg">Découvrir nos expertises</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-tertiary -->
+            <a href="#devis" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-2 border border-light-on-primary/40 bg-light-primary/60 text-light-on-primary px-6 py-3.5 rounded-sm font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary">
+              <span data-design-text-token="label-lg">Parler de votre projet</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-4 border-l border-light-secondary/40 pl-6">
+          <span class="font-label text-label-md text-light-secondary uppercase">Positionnement</span>
+          <p class="font-body text-body-md text-light-on-primary/90">
+            « De l&#39;étude à la réalisation, un partenaire pour chaque projet. »
+          </p>
+          <span class="font-label text-label-sm text-light-on-primary/70">Ben Aknoun, Alger — Algérie</span>
+        </div>
+      </div>
+
+      <div class="relative border-t border-light-on-primary/15 bg-light-primary/90">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-4 flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-primary/80 uppercase">Bureau d&#39;Études &amp; Entreprise de Réalisation</span>
+          <a href="#apropos" class="inline-flex items-center gap-2 font-label text-label-sm text-light-secondary hover:text-light-on-primary transition-colors duration-state-change">
+            <span>Défiler pour découvrir</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">south</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. ABOUT THE COMPANY -->
+    <section id="apropos" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-0.5 bg-light-secondary"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">QUI SOMMES-NOUS ?</span>
+          </div>
+
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+            Une expertise multidisciplinaire au service de vos projets.
+          </h2>
+
+          <div class="flex flex-col gap-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+            <p>
+              E.U.R.L SAMA BINA est une entreprise d&#39;étude et de réalisation spécialisée dans les travaux de bâtiment, les travaux publics et les travaux hydrauliques.
+            </p>
+            <p>
+              Grâce à une équipe pluridisciplinaire composée d&#39;architectes, d&#39;ingénieurs, d&#39;artisans et de spécialistes du bâtiment, l&#39;entreprise intervient dans les études, l&#39;exécution et le suivi technique et administratif des chantiers.
+            </p>
+            <p>
+              Son approche couvre plusieurs domaines, de la conception architecturale aux travaux de gros œuvre, jusqu&#39;aux aménagements intérieurs et extérieurs.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-light-outline-variant">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-primary uppercase">Domaine 01</span>
+              <span class="font-headline text-title-md text-light-on-surface">Bâtiment</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-primary uppercase">Domaine 02</span>
+              <span class="font-headline text-title-md text-light-on-surface">Travaux Publics</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-primary uppercase">Domaine 03</span>
+              <span class="font-headline text-title-md text-light-on-surface">Hydraulique</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpzFSN_Mq3uLmx2NGDJ4ZeFF0owdomgy-dxUw4iDzCU5apc9qkQwq4Cyx5qvIehQfI65wzHYh65H7TJ01kqWkQNIfb3OwO80144zwfLHhrTIlDjgLhRaH82ZEHcnpDH54cFD9kTD9UCD8e5pEID_AUpb_wtHLm01FTrJ8z6Jgs-bqCrFEIrGnYuBPUZzwu7sVL4sqtkuz7YCKX9q1kl_15WrdzNzcYxhQmgM_CYT7PsuwWuJKYzQxQgz4" alt="Plans architecturaux et études techniques" class="w-full h-full object-cover" data-stitch-original-src="7a6d1a9639298a4f===../../images/about_blueprint.jpg">
+            </div>
+            <figcaption class="p-4 border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">Conception &amp; Plans</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">ÉTUDES</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col md:mt-10">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdkNGld-Oob-2KY3xk28SA71_mHxp3KniVq1D2vAJO5se7FGaLv1t3vZDf2DHUXDuB99y63r_NlYrc4xM9i3SnQ0273mkTSqwBELip1vS3TzP-LZ7byO5lK1BoT8Ul8IQvHH6YavGy1BnYlREnFfKCcMKzN5RPk2topXfCPA5W1B1pSrYOc8cGOpPEDmadTbpCjzFpkOh7FfxReL67a1O08bRyUwnBYwmYyiZinzunwgGk-p4" alt="Exécution de chantier en béton armé" class="w-full h-full object-cover" data-stitch-original-src="e00d80fdae806248===../../images/about_site.jpg">
+            </div>
+            <figcaption class="p-4 border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">Exécution &amp; Suivi</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">CHANTIER</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. OUR EXPERTISES -->
+    <section id="expertises" class="bg-light-background py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-0.5 bg-light-secondary"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">NOS DOMAINES D&#39;EXPERTISE</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Des compétences complémentaires pour une prise en charge globale.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              De l&#39;ingénierie de conception aux finitions extérieures, chaque pôle technique collabore sous une même direction.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+          <!-- Expertise 01 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <div class="aspect-[16/10] overflow-hidden bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-tUPucmy1WSWuFSQsJZIlZ8w0zmRmtwd8oYlbpfz5eEPQWYzPRg72VIWk03NRV525xOKKB56KyvrwN-4tM7VP1612ruKrEO16nLC2oF2abSnHMp5vbg2F4hQcueB9CfG2yYq5Zfp3aaYkBFK7BFDEammcS_FF7acezi8WMSgbdad89kcY4s3QRC_-ligZ2xk4QFcpa38k-Mw5VFZcEFpv8FeSQ4oHIqFso1oUyjf34pwQDv0" alt="Études architecturales et modélisation 3D" class="w-full h-full object-cover" data-stitch-original-src="6d4b0fb2b10a4e8b===../../images/exp_etudes.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">01 — Études &amp; Ingénierie</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Conception, génie civil &amp; 3D</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Études architecturales, génie civil, VRD, études techniques, conception de projets et modélisation 3D.
+                </p>
+              </div>
+            </div>
+            <footer class="px-6 py-4 border-t border-light-outline-variant bg-light-surface-container-low/50">
+              <button type="button" data-expertise="etudes" class="expertise-detail-btn inline-flex items-center gap-2 font-headline text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Détails des prestations</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Expertise 02 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <div class="aspect-[16/10] overflow-hidden bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDueHJwbj7RBAbOBgP_NViQN-K8ABraHwJOYYlIOS36vvxbrn-_NdITwFvlJKu-3o-xq728ztY58w8durYQ-09a_26CZQePRMth--9qyjxaL9yMtxr38vJLTjCytP5O0yg4Z6OYZbrl2aYK43a8Tg2k35Xk1lyEPsS1hpbnqpHL6Udwn-yyUTq6exKZ7Xv-lSWqZ0q-LTuhmwKp3kMJZCFpQKeNwXAXiuTLIV3ubi755zMwW5t7nqsdkQ" alt="Construction et gros œuvre en béton armé" class="w-full h-full object-cover" data-stitch-original-src="fdc110419df3a74d===../../images/exp_gros_oeuvre.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">02 — Construction &amp; Gros Œuvre</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Structures, fondations &amp; bâti</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Construction de bâtiments et villas, terrassement, infrastructures, béton armé, charpente métallique et maçonnerie.
+                </p>
+              </div>
+            </div>
+            <footer class="px-6 py-4 border-t border-light-outline-variant bg-light-surface-container-low/50">
+              <button type="button" data-expertise="gros-oeuvre" class="expertise-detail-btn inline-flex items-center gap-2 font-headline text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Détails des prestations</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Expertise 03 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <div class="aspect-[16/10] overflow-hidden bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWHi4ATDNZ2tgc11lMrFBxMeyRuAXMU64dZjui-P2AMDmbb9-VTNaGzyO2nSQ2iwSwwyGrBB9F6wEYuAtTBMTJuJz37EJp-725ga0nt2LxGZpuwt1Zd1wQZzxfhwAP5i7obQdvKLRxHKcaLQ1KRyZzF0cdfjcLZE9vFZwia6UD1tiUJbq1zxYYIXNxoDk3LD8SVEfpg4dwitQaDolq6Aiayu9RGK_cOTdVs9_X4t318wAJadlkqV_wmBTGZw" alt="Aménagement intérieur et finitions architecturales" class="w-full h-full object-cover" data-stitch-original-src="cbcc2932ed53e339===../../images/exp_second_oeuvre.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">03 — Aménagement &amp; Second Œuvre</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Revêtements, aluminium &amp; finitions</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Aménagement intérieur et extérieur, plâtrerie, carrelage, menuiserie aluminium, ferronnerie et finitions architecturales.
+                </p>
+              </div>
+            </div>
+            <footer class="px-6 py-4 border-t border-light-outline-variant bg-light-surface-container-low/50">
+              <button type="button" data-expertise="second-oeuvre" class="expertise-detail-btn inline-flex items-center gap-2 font-headline text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Détails des prestations</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Expertise 04 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <div class="aspect-[16/10] overflow-hidden bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7vsWoeIr7dpSZmUDde3G71WeFPM3UYv2dU47175kiHip6jnqBif_UHysoVO_0iBDmu6d_et4El-GhX6VYIFfPX_2JnjT9Xws7sk8sbNxyrm9CGV4UxCH4tlx4ROeDUSzzbdHNtumhUOVUiGfoopUa6A7OmzDuiKgcQi8xJsfRM8gZHmnNKj3E2H9cyWx8YOgmcwoSW20nxHGRm4Meo9U4WyaUcfksb6lXtS8FOz3CLtYFLXXXwIir" alt="Rénovation et habillage de façades HPL et GRC" class="w-full h-full object-cover" data-stitch-original-src="4063e82780877548===../../images/exp_renovation.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">04 — Rénovation &amp; Décoration</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Restauration &amp; habillage façades</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Rénovation, restauration, décoration intérieure, peinture, traitement des espaces et habillage de façades GRC et HPL.
+                </p>
+              </div>
+            </div>
+            <footer class="px-6 py-4 border-t border-light-outline-variant bg-light-surface-container-low/50">
+              <button type="button" data-expertise="renovation" class="expertise-detail-btn inline-flex items-center gap-2 font-headline text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Détails des prestations</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Expertise 05 (spans 2 cols on lg to balance 5-card grid) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="md:col-span-2 bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full">
+            <div class="md:col-span-6 overflow-hidden bg-light-surface-container-high min-h-64">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2XV9RaYB2JJLmvaVp2919JXXXSGzup9lLbEvwBZbfDAyYNCKlF7nL4I3E3UHfiLOtCfaVSXYdPq3S4lHfEGzMC959ai3lko8oQyeDthA5yQCrFPzpqgBaEme9B7z7wgroI0Qs5BztH4r8Ypii6MKz9i26xp5p-muYyhIW5PBSLo3VQtcz_sXYSiPq-Vo9aJWzWXSdoK9lH_UP8riyWhxx_bEwdmTKdJP0g7A3KUDusTLtRUr2Hl4n66vD" alt="Piscine moderne, jardin et aménagement extérieur" class="w-full h-full object-cover" data-stitch-original-src="07d40827298c5914===../../images/exp_installations.jpg">
+            </div>
+            <div class="md:col-span-6 flex flex-col justify-between">
+              <div class="p-6 flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">05 — Installations &amp; Aménagements Extérieurs</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Lots techniques, piscines &amp; espaces verts</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Électricité, plomberie, étanchéité, piscines, jardins et espaces verts, ferronnerie, charpente métallique et systèmes domotiques.
+                </p>
+              </div>
+              <footer class="px-6 py-4 border-t border-light-outline-variant bg-light-surface-container-low/50">
+                <button type="button" data-expertise="installations" class="expertise-detail-btn inline-flex items-center gap-2 font-headline text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Détails des prestations</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. OUR APPROACH -->
+    <section id="methode" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-12">
+        <div class="flex flex-col gap-3 max-w-2xl">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-0.5 bg-light-secondary"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">NOTRE MÉTHODE</span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+            Un accompagnement structuré, de la conception à la livraison.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary">01</span>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">assignment</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-light-on-surface">Analyse du besoin</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Compréhension des attentes du maître d&#39;ouvrage et des exigences du projet.</p>
+          </div>
+
+          <div class="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary">02</span>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">architecture</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-light-on-surface">Études &amp; Conception</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Élaboration des études architecturales et des dossiers techniques.</p>
+          </div>
+
+          <div class="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary">03</span>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">fact_check</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-light-on-surface">Préparation</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Préparation technique et administrative préalable au lancement du chantier.</p>
+          </div>
+
+          <div class="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary">04</span>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">engineering</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-light-on-surface">Réalisation</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Exécution des travaux de construction, de gros œuvre et d&#39;aménagement.</p>
+          </div>
+
+          <div class="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary">05</span>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">monitoring</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-light-on-surface">Suivi &amp; Coordination</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Suivi technique et administratif continu des activités sur chantier.</p>
+          </div>
+
+          <div class="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary">06</span>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">verified</span>
+            </div>
+            <h3 class="font-headline text-title-lg text-light-on-surface">Finalisation &amp; Livraison</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Réalisation des finitions architecturales et remise de l&#39;ouvrage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. PROJECT PORTFOLIO -->
+    <section id="realisations" class="bg-light-background py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-0.5 bg-light-secondary"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">NOS RÉALISATIONS</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Découvrez notre savoir-faire à travers nos projets.
+            </h2>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-md border-l-2 border-light-secondary pl-4">
+            Galerie illustrative présentant nos domaines d&#39;intervention. Les photographies vérifiées des chantiers réalisés sont intégrées progressivement.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="portfolio-filters" class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filtrer par catégorie">
+          <button type="button" data-filter="all" class="portfolio-filter-btn bg-light-primary text-light-on-primary px-4 py-2 rounded-sm font-headline text-label-lg transition-colors duration-state-change">Tous</button>
+          <button type="button" data-filter="etudes" class="portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change">Études architecturales</button>
+          <button type="button" data-filter="construction" class="portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change">Construction</button>
+          <button type="button" data-filter="gros-oeuvre" class="portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change">Gros œuvre</button>
+          <button type="button" data-filter="interieur" class="portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change">Aménagement intérieur</button>
+          <button type="button" data-filter="exterieur" class="portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change">Aménagement extérieur</button>
+          <button type="button" data-filter="renovation" class="portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change">Rénovation</button>
+          <button type="button" data-filter="3d" class="portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change">Design 3D</button>
+        </div>
+
+        <!-- Asymmetric Editorial Grid -->
+        <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <div role="button" tabindex="0" data-category="construction" data-title="Architecture résidentielle contemporaine" data-caption="Visuel illustratif — Construction de bâtiments et villas" data-src="../../images/hero_architecture.jpg" class="portfolio-item md:col-span-7 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden cursor-pointer">
+            <div class="aspect-[16/10] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOBDHldS4RGf8hkMejVqXfuXtzFm98Ly6frLaoauu9x4OVF_okKlVkqvePHERohMrm2Wnr_BE_tQ_9-9QNaMhb2W8B-JZpQuHxIq3tTvzXrSsP7clFOHiZ_HT3obNv-PwSX_a_2L-9j5Ns87-gTa81ri5s4-11XnfWk8N8TevMG32rNJ_5PmG8gdwgNtpI6Ba5ZaVPnv_ydOL0SttUhS-UUV64V2RK2WXy4-PwPVde_E7hHEt6h4MInMwCsA" alt="Visuel illustratif — Construction résidentielle" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="ccc1430369e2888f===../../images/hero_architecture.jpg">
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4 border-t border-light-outline-variant">
+              <div class="flex flex-col">
+                <span class="font-headline text-title-md text-light-on-surface">Construction résidentielle</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Visuel illustratif — Construction</span>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-category="etudes 3d" data-title="Études architecturales &amp; Modélisation 3D" data-caption="Visuel illustratif — Études architecturales et Design 3D" data-src="../../images/exp_etudes.jpg" class="portfolio-item md:col-span-5 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden cursor-pointer">
+            <div class="aspect-[16/10] md:aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-tUPucmy1WSWuFSQsJZIlZ8w0zmRmtwd8oYlbpfz5eEPQWYzPRg72VIWk03NRV525xOKKB56KyvrwN-4tM7VP1612ruKrEO16nLC2oF2abSnHMp5vbg2F4hQcueB9CfG2yYq5Zfp3aaYkBFK7BFDEammcS_FF7acezi8WMSgbdad89kcY4s3QRC_-ligZ2xk4QFcpa38k-Mw5VFZcEFpv8FeSQ4oHIqFso1oUyjf34pwQDv0" alt="Visuel illustratif — Études architecturales et 3D" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="6d4b0fb2b10a4e8b===../../images/exp_etudes.jpg">
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4 border-t border-light-outline-variant">
+              <div class="flex flex-col">
+                <span class="font-headline text-title-md text-light-on-surface">Études &amp; Conception 3D</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Visuel illustratif — Études / Design 3D</span>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-category="gros-oeuvre" data-title="Structure en béton armé" data-caption="Visuel illustratif — Gros œuvre et superstructures" data-src="../../images/exp_gros_oeuvre.jpg" class="portfolio-item md:col-span-4 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden cursor-pointer">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDueHJwbj7RBAbOBgP_NViQN-K8ABraHwJOYYlIOS36vvxbrn-_NdITwFvlJKu-3o-xq728ztY58w8durYQ-09a_26CZQePRMth--9qyjxaL9yMtxr38vJLTjCytP5O0yg4Z6OYZbrl2aYK43a8Tg2k35Xk1lyEPsS1hpbnqpHL6Udwn-yyUTq6exKZ7Xv-lSWqZ0q-LTuhmwKp3kMJZCFpQKeNwXAXiuTLIV3ubi755zMwW5t7nqsdkQ" alt="Visuel illustratif — Gros œuvre" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="fdc110419df3a74d===../../images/exp_gros_oeuvre.jpg">
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4 border-t border-light-outline-variant">
+              <div class="flex flex-col">
+                <span class="font-headline text-title-md text-light-on-surface">Structures &amp; Béton armé</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Visuel illustratif — Gros œuvre</span>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-category="interieur" data-title="Aménagement intérieur contemporain" data-caption="Visuel illustratif — Second œuvre et finitions intérieures" data-src="../../images/exp_second_oeuvre.jpg" class="portfolio-item md:col-span-4 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden cursor-pointer">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWHi4ATDNZ2tgc11lMrFBxMeyRuAXMU64dZjui-P2AMDmbb9-VTNaGzyO2nSQ2iwSwwyGrBB9F6wEYuAtTBMTJuJz37EJp-725ga0nt2LxGZpuwt1Zd1wQZzxfhwAP5i7obQdvKLRxHKcaLQ1KRyZzF0cdfjcLZE9vFZwia6UD1tiUJbq1zxYYIXNxoDk3LD8SVEfpg4dwitQaDolq6Aiayu9RGK_cOTdVs9_X4t318wAJadlkqV_wmBTGZw" alt="Visuel illustratif — Aménagement intérieur" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="cbcc2932ed53e339===../../images/exp_second_oeuvre.jpg">
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4 border-t border-light-outline-variant">
+              <div class="flex flex-col">
+                <span class="font-headline text-title-md text-light-on-surface">Finitions intérieures</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Visuel illustratif — Aménagement intérieur</span>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-category="renovation" data-title="Rénovation &amp; Habillage de façade" data-caption="Visuel illustratif — Rénovation et traitement de façades HPL/GRC" data-src="../../images/exp_renovation.jpg" class="portfolio-item md:col-span-4 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden cursor-pointer">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7vsWoeIr7dpSZmUDde3G71WeFPM3UYv2dU47175kiHip6jnqBif_UHysoVO_0iBDmu6d_et4El-GhX6VYIFfPX_2JnjT9Xws7sk8sbNxyrm9CGV4UxCH4tlx4ROeDUSzzbdHNtumhUOVUiGfoopUa6A7OmzDuiKgcQi8xJsfRM8gZHmnNKj3E2H9cyWx8YOgmcwoSW20nxHGRm4Meo9U4WyaUcfksb6lXtS8FOz3CLtYFLXXXwIir" alt="Visuel illustratif — Rénovation de façade" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="4063e82780877548===../../images/exp_renovation.jpg">
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4 border-t border-light-outline-variant">
+              <div class="flex flex-col">
+                <span class="font-headline text-title-md text-light-on-surface">Habillage de façade</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">Visuel illustratif — Rénovation</span>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-category="exterieur" data-title="Piscine &amp; Aménagement extérieur" data-caption="Visuel illustratif — Piscines, jardins et espaces verts" data-src="../../images/exp_installations.jpg" class="portfolio-item md:col-span-12 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden cursor-pointer grid grid-cols-1 md:grid-cols-12">
+            <div class="md:col-span-8 aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2XV9RaYB2JJLmvaVp2919JXXXSGzup9lLbEvwBZbfDAyYNCKlF7nL4I3E3UHfiLOtCfaVSXYdPq3S4lHfEGzMC959ai3lko8oQyeDthA5yQCrFPzpqgBaEme9B7z7wgroI0Qs5BztH4r8Ypii6MKz9i26xp5p-muYyhIW5PBSLo3VQtcz_sXYSiPq-Vo9aJWzWXSdoK9lH_UP8riyWhxx_bEwdmTKdJP0g7A3KUDusTLtRUr2Hl4n66vD" alt="Visuel illustratif — Aménagement extérieur et piscine" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="07d40827298c5914===../../images/exp_installations.jpg">
+            </div>
+            <div class="md:col-span-4 p-6 flex flex-col justify-between border-t md:border-t-0 md:border-l border-light-outline-variant">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm text-light-primary uppercase">Visuel illustratif</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Piscines &amp; Espaces extérieurs</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Conception et réalisation de bassins, terrasses et aménagements paysagers.</p>
+              </div>
+              <div class="flex items-center gap-2 font-headline text-label-lg text-light-primary pt-4">
+                <span>Agrandir l&#39;image</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_full</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09. EQUIPMENT & TECHNICAL RESOURCES -->
+    <section id="equipements" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-0.5 bg-light-secondary"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">NOS MOYENS DE RÉALISATION</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Des moyens adaptés aux exigences de vos chantiers.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              SAMA BINA mobilise des équipements et moyens matériels dédiés aux travaux de terrassement, de levage, de transport et d&#39;exécution sur chantier.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrASyH6c4kYB-_gb8BZIWcTgL9Mwi64dbXd78XkopLx2E0Lsrm754o16qzlgdDVT0pIC89t2Z0ef_tJS17alN4yVvy3k_ZTSsNOqaRztZOzFWJ7gDkHn9kv4M2JPa-mfY1WrGQZqI72aFW38q1tUH0Ym-TX4-yvFQEOEUfdG16OaRv9Ik4zkufMhqjwVyKXWD-fDeyDgWZloZ0uu7PxIEs_IamdXzvSCSfXylC25tMUMSHS2" alt="Pelle hydraulique sur chantier" class="w-full h-full object-cover" data-stitch-original-src="f83e972019847790===../../images/eq_pelle.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface">Pelles hydrauliques</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Moyens mobilisables pour les travaux de terrassement, d&#39;excavation et de préparation de terrain.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLGueTYhZOzQ0O2LR8W7BTWOdf_vc0G8q0aONBR5920n8FlbemZXEq1sic3BYShwPjoWxcBaMjUS1qf72veB_cUSerpkQKikwGxsguDPqQ-IvCfgyKfLtFrz2ze1bK_i1mQa3_8akv-sN4pKb4cT7u9s1bdA60O6REqtaWYLbReqEy59vAN4I4rZuYA0BzUeuNqgoBLiSk9OZBp8QjXDlOTbcLi2el4ic8gc-v973yCA" alt="Grue de chantier" class="w-full h-full object-cover" data-stitch-original-src="5e999271b5cb6ba6===../../images/eq_grue.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface">Grues</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Équipements de levage adaptés à l&#39;élévation des structures et à l&#39;approvisionnement en hauteur.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDupu55ZkTr5tAFZhd79lEkuQjO6J41yxlBjp5nkMePYGGlz9Cf42ARVarVwc_DGUjHWNfKxT0yxDnc7IKWv9-xL5X-o5URfWkKSuyAy6zap2PbqFMjPDGtIJf8YDnKZAe0YdLPj047dW6BZtBxXBXfHqGiBusW5rz-grpdRvofQNKUeHRTY_p6qwFAqrY3zxwT64MeI-jkXfOKyvHI5_aduPpOy7rFNhTBbdA7TPNV7ftt1A" alt="Camion de transport et chantier" class="w-full h-full object-cover" data-stitch-original-src="26f4f0b7ca35a023===../../images/eq_camion.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface">Camions</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Véhicules affectés à l&#39;acheminement des matériaux et à l&#39;évacuation des déblais de chantier.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdkNGld-Oob-2KY3xk28SA71_mHxp3KniVq1D2vAJO5se7FGaLv1t3vZDf2DHUXDuB99y63r_NlYrc4xM9i3SnQ0273mkTSqwBELip1vS3TzP-LZ7byO5lK1BoT8Ul8IQvHH6YavGy1BnYlREnFfKCcMKzN5RPk2topXfCPA5W1B1pSrYOc8cGOpPEDmadTbpCjzFpkOh7FfxReL67a1O08bRyUwnBYwmYyiZinzunwgGk-p4" alt="Engins de travaux publics" class="w-full h-full object-cover" data-stitch-original-src="e00d80fdae806248===../../images/about_site.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface">Engins de travaux publics</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Matériel lourd dédié aux infrastructures, voiries, réseaux divers (VRD) et ouvrages hydrauliques.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-Yx01MPVV_ZuV_wIEcxGONzWjMvou5crGDVvPBNMWK_8_BW3j7pIeBzrZNXRuzNZmdw9WWTpdWUeqfvu7JK-uuN3uuiQvZYR7eB7gmO5sFGB6WcsrOyIJDJoZLBRFhS-kF_x9xN8OJKyWJ6YIG-M_xoGmOkq2acygv9NI5svl4qmI8N8mEocBHnXy0HJ80fp9G-ESsq649C1QdPIeXXeDDzxF7M6gjC3Ts76-B7TkVKHmzVhZaLQW" alt="Matériel de manutention" class="w-full h-full object-cover" data-stitch-original-src="b4cb160abfd68ab2===../../images/eq_manutention.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface">Matériel de manutention</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Solutions de manutention pour la gestion logistique et le déplacement des charges sur site.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpzFSN_Mq3uLmx2NGDJ4ZeFF0owdomgy-dxUw4iDzCU5apc9qkQwq4Cyx5qvIehQfI65wzHYh65H7TJ01kqWkQNIfb3OwO80144zwfLHhrTIlDjgLhRaH82ZEHcnpDH54cFD9kTD9UCD8e5pEID_AUpb_wtHLm01FTrJ8z6Jgs-bqCrFEIrGnYuBPUZzwu7sVL4sqtkuz7YCKX9q1kl_15WrdzNzcYxhQmgM_CYT7PsuwWuJKYzQxQgz4" alt="Outillage de chantier et équipements techniques" class="w-full h-full object-cover" data-stitch-original-src="7a6d1a9639298a4f===../../images/about_blueprint.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2">
+              <h3 class="font-headline text-title-lg text-light-on-surface">Outillage de chantier</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Ensemble d&#39;outillages spécialisés pour le gros œuvre, le second œuvre et les finitions.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. WHY WORK WITH SAMA BINA -->
+    <section id="engagements" class="bg-light-background py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-12">
+        <div class="flex flex-col gap-3 max-w-2xl">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-0.5 bg-light-secondary"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">NOS ENGAGEMENTS</span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+            Une organisation intégrée pour mieux concrétiser vos projets.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-3">
+            <span class="font-label text-label-md text-light-primary">01</span>
+            <h3 class="font-headline text-title-md text-light-on-surface">Équipe pluridisciplinaire</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Architectes, ingénieurs, maçons, artisans et spécialistes réunis autour de votre ouvrage.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-3">
+            <span class="font-label text-label-md text-light-primary">02</span>
+            <h3 class="font-headline text-title-md text-light-on-surface">Études &amp; Réalisation</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Coordination directe entre les études techniques de conception et l&#39;exécution des travaux.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-3">
+            <span class="font-label text-label-md text-light-primary">03</span>
+            <h3 class="font-headline text-title-md text-light-on-surface">Suivi des chantiers</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Suivi technique et administratif structuré à chaque étape d&#39;avancement du chantier.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-3">
+            <span class="font-label text-label-md text-light-primary">04</span>
+            <h3 class="font-headline text-title-md text-light-on-surface">Compétences complémentaires</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Un réseau de spécialistes et un atelier dédié à la menuiserie aluminium et à la ferronnerie.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CALL TO ACTION -->
+    <section class="bg-light-primary text-light-on-primary py-section-md border-b border-light-secondary/30">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+        <div class="flex flex-col gap-3 max-w-2xl">
+          <h2 data-design-text-token="display-md" class="font-display text-display-md text-light-on-primary text-balance">
+            Vous avez un projet en tête ?
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary/90 text-pretty">
+            Construction, rénovation, études architecturales ou aménagement : échangeons autour de votre besoin et étudions ensemble les solutions adaptées.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 shrink-0">
+          <a href="#devis" class="inline-flex items-center justify-center gap-2 bg-light-secondary text-light-on-secondary px-6 py-3.5 rounded-sm font-headline text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Demander une étude</span>
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 border border-light-on-primary/40 text-light-on-primary px-6 py-3.5 rounded-sm font-headline text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contacter notre équipe</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. PROJECT INQUIRY FORM -->
+    <section id="devis" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8 flex flex-col gap-10">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-0.5 bg-light-secondary"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">DEMANDE D&#39;ÉTUDE OU DE DEVIS</span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Présentez-nous votre projet.
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Quelques informations nous permettront de mieux comprendre votre besoin.
+          </p>
+        </div>
+
+        <form id="project-inquiry-form" novalidate class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-6 lg:p-8 flex flex-col gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Nom complet *</span>
+              <input id="f-name" name="name" type="text" required placeholder="Votre nom et prénom" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <span id="err-name" class="hidden font-body text-body-sm text-light-error">Veuillez renseigner votre nom complet.</span>
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Entreprise (facultatif)</span>
+              <input id="f-company" name="company" type="text" placeholder="Raison sociale ou organisme" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Numéro de téléphone *</span>
+              <input id="f-phone" name="phone" type="tel" required inputmode="tel" placeholder="+213 7XX XX XX XX" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <span id="err-phone" class="hidden font-body text-body-sm text-light-error">Veuillez saisir un numéro de téléphone valide (au moins 9 chiffres).</span>
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Adresse e-mail *</span>
+              <input id="f-email" name="email" type="email" required inputmode="email" placeholder="nom@domaine.dz" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <span id="err-email" class="hidden font-body text-body-sm text-light-error">Veuillez saisir une adresse e-mail valide.</span>
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Type de projet *</span>
+              <select id="f-type" name="type" required class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value>Sélectionnez un type de projet</option>
+                <option value="Étude architecturale">Étude architecturale</option>
+                <option value="Génie civil">Génie civil</option>
+                <option value="VRD">VRD</option>
+                <option value="Construction">Construction</option>
+                <option value="Gros œuvre">Gros œuvre</option>
+                <option value="Charpente métallique">Charpente métallique</option>
+                <option value="Rénovation">Rénovation</option>
+                <option value="Aménagement intérieur">Aménagement intérieur</option>
+                <option value="Aménagement extérieur">Aménagement extérieur</option>
+                <option value="Piscine">Piscine</option>
+                <option value="Autre">Autre</option>
+              </select>
+              <span id="err-type" class="hidden font-body text-body-sm text-light-error">Veuillez sélectionner le type de projet.</span>
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Localisation du projet *</span>
+              <input id="f-location" name="location" type="text" required placeholder="Commune, Wilaya (ex. Ben Aknoun, Alger)" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <span id="err-location" class="hidden font-body text-body-sm text-light-error">Veuillez préciser la localisation du projet.</span>
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Surface approximative (facultatif)</span>
+              <input id="f-surface" name="surface" type="text" placeholder="Ex. 350 m²" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span class="font-headline text-label-lg text-light-on-surface">Budget estimatif (facultatif)</span>
+              <input id="f-budget" name="budget" type="text" placeholder="Fourchette budgétaire envisagée" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-2">
+            <span class="font-headline text-label-lg text-light-on-surface">Description du projet *</span>
+            <textarea id="f-desc" name="description" rows="4" required placeholder="Décrivez vos objectifs, l&#39;état actuel du terrain ou du bâti et vos attentes..." class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            <span id="err-desc" class="hidden font-body text-body-sm text-light-error">Veuillez décrire brièvement votre projet.</span>
+          </label>
+
+          <label class="flex flex-col gap-2">
+            <span class="font-headline text-label-lg text-light-on-surface">Upload de plans et documents (facultatif)</span>
+            <input id="f-files" name="files" type="file" multiple accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-2.5 font-body text-body-sm text-light-on-surface-variant">
+            <span class="font-body text-body-sm text-light-on-surface-variant">Formats acceptés : PDF, DWG, DXF, JPG, PNG.</span>
+          </label>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+            <button id="submit-inquiry-btn" type="submit" class="inline-flex items-center justify-center gap-2 bg-light-secondary text-light-on-secondary px-7 py-3.5 rounded-sm font-headline text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Envoyer ma demande</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            </button>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Prototype interactif — aucune donnée n&#39;est transmise à un serveur distant.</span>
+          </div>
+
+          <div id="inquiry-success" class="hidden bg-light-surface border border-light-success rounded-sm p-5 flex items-start gap-3" role="status">
+            <span class="material-symbols-outlined text-light-success text-title-lg" aria-hidden="true">check_circle</span>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-light-on-surface">Demande préparée avec succès</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Votre récapitulatif de projet a été validé dans cette démonstration interactive. Pour transmettre votre dossier directement à l&#39;équipe SAMA BINA, utilisez le bouton WhatsApp ou l&#39;adresse e-mail ci-dessous.
+              </p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 13. CONTACT SECTION -->
+    <section id="contact" class="bg-light-background py-section-lg">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-0.5 bg-light-secondary"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">CONTACT &amp; LOCALISATION</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+              Contactez-nous
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              E.U.R.L SAMA BINA — Étude et réalisation en travaux bâtiment, travaux publics et hydrauliques.
+            </p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-5">
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">location_on</span>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Adresse</span>
+                <p class="font-body text-body-md text-light-on-surface">
+                  Cité des 360 logements, Ilot N°01, Section 12, Bâtiment D35, Lot N°690, Ben Aknoun, Alger, Algérie.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">call</span>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Téléphone</span>
+                <a href="tel:+213771050465" class="font-headline text-title-md text-light-primary hover:underline tabular-nums">+213 771 05 04 65</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">mail</span>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">E-mail</span>
+                <a href="mailto:samabina.dz@gmail.com" class="font-headline text-title-md text-light-primary hover:underline">samabina.dz@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">language</span>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Site web</span>
+                <span class="font-body text-body-md text-light-on-surface">www.samabina-dz.com</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-light-outline-variant flex flex-wrap gap-3">
+              <a href="https://wa.me/213771050465" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-light-secondary text-light-on-secondary px-5 py-3 rounded-sm font-headline text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span>Échanger sur WhatsApp</span>
+              </a>
+              <a href="tel:+213771050465" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-5 py-3 rounded-sm font-headline text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span>Appeler</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-4">
+          <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 h-full min-h-80 flex flex-col justify-between">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-primary uppercase">BEN AKNOUN, ALGER</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Plan de situation</h3>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">map</span>
+            </div>
+
+            <div class="my-6 flex-1 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-6 flex flex-col items-center justify-center text-center gap-3">
+              <span class="material-symbols-outlined text-light-primary text-display-md" aria-hidden="true">pin_drop</span>
+              <p class="font-headline text-title-md text-light-on-surface">E.U.R.L SAMA BINA</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant max-w-sm">
+                Cité des 360 logements, Ilot N°01, Section 12, Bâtiment D35, Lot N°690 — Ben Aknoun, Alger, Algérie.
+              </p>
+            </div>
+
+            <a href="https://maps.google.com/?q=Ben+Aknoun+Alger+Algerie" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 border border-light-outline-variant bg-light-surface text-light-primary px-5 py-3 rounded-sm font-headline text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span>Ouvrir la localisation sur Google Maps</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 14. FOOTER -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-light-secondary/40">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4 flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <div class="h-14 w-14 bg-light-surface rounded-sm p-1 flex items-center justify-center shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYBYLDWCqwP4iEnvmji5LCJxq_ZQowqWMwGEnc7DvZK-ncOgSR6ug5damUZYaBlXuCo2AtWONiIN3KstI58AXhd4U7JO5ip8VWcN9OvwUl1JX4kGcz669EtwTWSR9u9damaXvd7zSxXpBNQD3-pKEFejoVaGYcmMycGrSroPkZTd51E7Dm1bgod7u2C2Kd1x8jMaxXMkPighC4iGRk2h3nFtiJItAHJ-Xf4BtlSFrB6c_kavFcQXGjDik" alt="Logo officiel E.U.R.L SAMA BINA" class="h-full w-full object-contain" data-stitch-original-src="9d949d3113d01ed5===../../uploads/915079465_1822642516533128_7307825561464-d5fe4d.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-primary">E.U.R.L SAMA BINA</span>
+            <span class="font-label text-label-sm text-light-secondary uppercase">م.ذ.ش.و.ذ.م.م سما بناء</span>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-light-on-primary/85 text-pretty">
+          SAMA BINA accompagne vos projets de construction, d&#39;études et d&#39;aménagement, de la conception à la réalisation.
+        </p>
+      </div>
+
+      <div class="lg:col-span-2 flex flex-col gap-3">
+        <span class="font-label text-label-md text-light-secondary uppercase">Navigation</span>
+        <nav class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/85">
+          <a href="#accueil" class="hover:text-light-secondary transition-colors">Accueil</a>
+          <a href="#apropos" class="hover:text-light-secondary transition-colors">À propos</a>
+          <a href="#expertises" class="hover:text-light-secondary transition-colors">Nos expertises</a>
+          <a href="#realisations" class="hover:text-light-secondary transition-colors">Nos réalisations</a>
+          <a href="#equipements" class="hover:text-light-secondary transition-colors">Nos équipements</a>
+          <a href="#contact" class="hover:text-light-secondary transition-colors">Contact</a>
+        </nav>
+      </div>
+
+      <div class="lg:col-span-3 flex flex-col gap-3">
+        <span class="font-label text-label-md text-light-secondary uppercase">Expertises</span>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/85">
+          <li>Études &amp; Ingénierie</li>
+          <li>Construction &amp; Gros Œuvre</li>
+          <li>Aménagement &amp; Second Œuvre</li>
+          <li>Rénovation &amp; Décoration</li>
+          <li>Installations &amp; Aménagements Extérieurs</li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3 flex flex-col gap-3">
+        <span class="font-label text-label-md text-light-secondary uppercase">Coordonnées</span>
+        <div class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/85">
+          <p>Ben Aknoun, Alger, Algérie</p>
+          <a href="tel:+213771050465" class="hover:text-light-secondary tabular-nums">+213 771 05 04 65</a>
+          <a href="mailto:samabina.dz@gmail.com" class="hover:text-light-secondary">samabina.dz@gmail.com</a>
+          <span>www.samabina-dz.com</span>
+          <a href="https://wa.me/213771050465" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-light-secondary hover:underline pt-1">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>WhatsApp : +213 771 05 04 65</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-light-on-primary/15">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-body text-body-sm text-light-on-primary/75">© 2026 E.U.R.L SAMA BINA. Tous droits réservés.</span>
+        <span class="font-label text-label-sm text-light-secondary">De l&#39;étude à la réalisation</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EXPERTISE DETAIL MODAL -->
+  <div id="expertise-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-exp-title">
+    <div id="expertise-modal-backdrop" class="fixed inset-0 bg-light-scrim/65"></div>
+    <div class="relative bg-light-surface border border-light-outline-variant rounded-sm max-w-xl w-full p-6 lg:p-8 flex flex-col gap-5 z-10">
+      <div class="flex items-start justify-between gap-4 border-b border-light-outline-variant pb-4">
+        <div class="flex flex-col gap-1">
+          <span id="modal-exp-code" class="font-label text-label-md text-light-primary uppercase"></span>
+          <h3 id="modal-exp-title" class="font-headline text-headline-sm text-light-on-surface"></h3>
+        </div>
+        <button id="expertise-modal-close" type="button" aria-label="Fermer les détails" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-primary rounded-sm hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <ul id="modal-exp-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-body text-body-md text-light-on-surface"></ul>
+      <div class="pt-4 border-t border-light-outline-variant flex items-center justify-end gap-3">
+        <a href="#devis" id="modal-exp-cta" class="inline-flex items-center justify-center gap-2 bg-light-secondary text-light-on-secondary px-5 py-2.5 rounded-sm font-headline text-label-lg hover:bg-light-secondary-container">
+          <span>Demander un devis</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO LIGHTBOX -->
+  <div id="portfolio-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div id="lightbox-backdrop" class="fixed inset-0 bg-light-scrim/85"></div>
+    <div class="relative bg-light-surface border border-light-outline-variant rounded-sm max-w-4xl w-full overflow-hidden z-10 flex flex-col">
+      <div class="flex items-center justify-between p-4 border-b border-light-outline-variant">
+        <div class="flex flex-col">
+          <h3 id="lightbox-title" class="font-headline text-title-lg text-light-on-surface"></h3>
+          <span id="lightbox-caption" class="font-label text-label-sm text-light-on-surface-variant"></span>
+        </div>
+        <button id="lightbox-close" type="button" aria-label="Fermer l&#39;image" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-primary rounded-sm hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="bg-light-surface-container-high max-h-[75vh] overflow-hidden flex items-center justify-center">
+        <img id="lightbox-img" src alt class="w-full h-full max-h-[75vh] object-contain">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile Drawer
+      var drawer = document.getElementById('mobile-drawer');
+      var openBtn = document.getElementById('mobile-menu-open');
+      var closeBtn = document.getElementById('mobile-menu-close');
+      var backdrop = document.getElementById('mobile-drawer-backdrop');
+      if (openBtn && drawer) {
+        openBtn.addEventListener('click', function () { drawer.classList.remove('hidden'); });
+      }
+      function closeDrawer() { if (drawer) drawer.classList.add('hidden'); }
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if (backdrop) backdrop.addEventListener('click', closeDrawer);
+      document.querySelectorAll('.drawer-link').forEach(function (el) {
+        el.addEventListener('click', closeDrawer);
+      });
+
+      // Expertise Details Modal
+      var expertiseData = {
+        'etudes': {
+          code: '01 — ÉTUDES & INGÉNIERIE',
+          title: 'Études architecturales & techniques',
+          items: ['Études architecturales', 'Architecture', 'Génie civil', 'VRD', 'Études techniques', 'Conception de projets', 'Modélisation 3D']
+        },
+        'gros-oeuvre': {
+          code: '02 — CONSTRUCTION & GROS ŒUVRE',
+          title: 'Construction, structures & infrastructures',
+          items: ['Construction de bâtiments', 'Construction de maisons et villas', 'Terrassement', 'Démolition', 'Infrastructures', 'Fondations', 'Superstructures', 'Béton armé', 'Charpente métallique', 'Maçonnerie']
+        },
+        'second-oeuvre': {
+          code: '03 — AMÉNAGEMENT & SECOND ŒUVRE',
+          title: 'Aménagement & finitions architecturales',
+          items: ['Aménagement intérieur', 'Aménagement extérieur', 'Plâtrerie', 'Carrelage', 'Revêtements', 'Menuiserie aluminium', 'Ferronnerie', 'Finitions architecturales']
+        },
+        'renovation': {
+          code: '04 — RÉNOVATION & DÉCORATION',
+          title: 'Rénovation, décoration & façades',
+          items: ['Rénovation', 'Restauration', 'Décoration intérieure', 'Peinture intérieure et extérieure', 'Traitement des espaces', 'Habillage de façades', 'GRC', 'HPL']
+        },
+        'installations': {
+          code: '05 — INSTALLATIONS & AMÉNAGEMENTS EXTÉRIEURS',
+          title: 'Lots techniques, piscines & domotique',
+          items: ['Électricité', 'Plomberie', 'Étanchéité', 'Piscines', 'Jardins et espaces verts', 'Ferronnerie', 'Charpente métallique', 'Systèmes domotiques']
+        }
+      };
+
+      var expModal = document.getElementById('expertise-modal');
+      var expCode = document.getElementById('modal-exp-code');
+      var expTitle = document.getElementById('modal-exp-title');
+      var expList = document.getElementById('modal-exp-list');
+      var expClose = document.getElementById('expertise-modal-close');
+      var expBackdrop = document.getElementById('expertise-modal-backdrop');
+      var expCta = document.getElementById('modal-exp-cta');
+
+      document.querySelectorAll('.expertise-detail-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-expertise');
+          var data = expertiseData[key];
+          if (!data || !expModal) return;
+          expCode.textContent = data.code;
+          expTitle.textContent = data.title;
+          expList.innerHTML = '';
+          data.items.forEach(function (item) {
+            var li = document.createElement('li');
+            li.className = 'flex items-center gap-2 bg-light-surface-container-low border border-light-outline-variant px-3 py-2 rounded-sm';
+            li.innerHTML = '<span class="w-1.5 h-1.5 bg-light-secondary shrink-0"></span><span>' + item + '</span>';
+            expList.appendChild(li);
+          });
+          expModal.classList.remove('hidden');
+          expModal.classList.add('flex');
+        });
+      });
+
+      function closeExpModal() {
+        if (!expModal) return;
+        expModal.classList.add('hidden');
+        expModal.classList.remove('flex');
+      }
+      if (expClose) expClose.addEventListener('click', closeExpModal);
+      if (expBackdrop) expBackdrop.addEventListener('click', closeExpModal);
+      if (expCta) expCta.addEventListener('click', closeExpModal);
+
+      // Portfolio Filters
+      var filterBtns = document.querySelectorAll('.portfolio-filter-btn');
+      var portfolioItems = document.querySelectorAll('.portfolio-item');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.className = 'portfolio-filter-btn bg-light-surface border border-light-outline-variant text-light-on-surface px-4 py-2 rounded-sm font-headline text-label-lg hover:border-light-primary transition-colors duration-state-change';
+          });
+          btn.className = 'portfolio-filter-btn bg-light-primary text-light-on-primary px-4 py-2 rounded-sm font-headline text-label-lg transition-colors duration-state-change';
+          portfolioItems.forEach(function (item) {
+            var cats = item.getAttribute('data-category') || '';
+            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Lightbox
+      var lightbox = document.getElementById('portfolio-lightbox');
+      var lbImg = document.getElementById('lightbox-img');
+      var lbTitle = document.getElementById('lightbox-title');
+      var lbCaption = document.getElementById('lightbox-caption');
+      var lbClose = document.getElementById('lightbox-close');
+      var lbBackdrop = document.getElementById('lightbox-backdrop');
+
+      portfolioItems.forEach(function (item) {
+        function openLb() {
+          if (!lightbox) return;
+          lbImg.src = item.getAttribute('data-src');
+          lbImg.alt = item.getAttribute('data-title');
+          lbTitle.textContent = item.getAttribute('data-title');
+          lbCaption.textContent = item.getAttribute('data-caption');
+          lightbox.classList.remove('hidden');
+          lightbox.classList.add('flex');
+        }
+        item.addEventListener('click', openLb);
+        item.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(); }
+        });
+      });
+      function closeLb() {
+        if (!lightbox) return;
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      }
+      if (lbClose) lbClose.addEventListener('click', closeLb);
+      if (lbBackdrop) lbBackdrop.addEventListener('click', closeLb);
+
+      // Inquiry Form Validation
+      var form = document.getElementById('project-inquiry-form');
+      var successBox = document.getElementById('inquiry-success');
+      var submitBtn = document.getElementById('submit-inquiry-btn');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var valid = true;
+
+          function checkField(inputId, errId, testFn) {
+            var el = document.getElementById(inputId);
+            var err = document.getElementById(errId);
+            if (!el || !err) return;
+            var ok = testFn(el.value.trim());
+            if (!ok) {
+              err.classList.remove('hidden');
+              el.setAttribute('aria-invalid', 'true');
+              valid = false;
+            } else {
+              err.classList.add('hidden');
+              el.removeAttribute('aria-invalid');
+            }
+          }
+
+          checkField('f-name', 'err-name', function (v) { return v.length >= 2; });
+          checkField('f-phone', 'err-phone', function (v) { return v.replace(/\D/g, '').length >= 9; });
+          checkField('f-email', 'err-email', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); });
+          checkField('f-type', 'err-type', function (v) { return v !== ''; });
+          checkField('f-location', 'err-location', function (v) { return v.length >= 2; });
+          checkField('f-desc', 'err-desc', function (v) { return v.length >= 10; });
+
+          if (!valid) return;
+
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.querySelector('span').textContent = 'Préparation en cours...';
+          }
+          setTimeout(function () {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.querySelector('span').textContent = 'Envoyer ma demande';
+            }
+            if (successBox) successBox.classList.remove('hidden');
+          }, 400);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
